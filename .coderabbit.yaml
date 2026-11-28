@@ -1,0 +1,8 @@
+reviews:
+  auto_review:
+    enabled: true
+    auto_pause_after_reviewed_commits: 20
+  tools:
+    eslint:
+      enabled: true
+      config_file: "eslint.config.js"
