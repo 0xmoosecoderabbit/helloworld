@@ -1,0 +1,8 @@
+{
+  "name": "boundary/phpstan-probe",
+  "autoload": {
+    "psr-4": {
+      "Boundary\\": "src/"
+    }
+  }
+}
