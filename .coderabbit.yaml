@@ -1,6 +1,5 @@
 reviews:
   review_details: true
   tools:
-    phpstan:
+    eslint:
       enabled: true
-      level: "0"
