@@ -1,0 +1,10 @@
+parameters:
+    level: 0
+    paths:
+        - probe.php
+
+services:
+    -
+        class: Boundary\CommandRule
+        tags:
+            - phpstan.rules.rule
